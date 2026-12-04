@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "lastUpdated": "2026-12-04T22:50:03.246Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "圣本托之屋 / Pedro Haruf",
+      "imageUrl": "https://images.adsttc.com/media/images/6b0e/ff49/c1e6/c900/01d6/35ff/medium_jpg/_08A8191-Pano-Edit_copyright_manuel_sa.jpg?1796145759",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189580/sheng-ben-tuo-zhi-wu-pedro-haruf",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "双景之屋 / Studio Saxe",
+      "imageUrl": "https://images.adsttc.com/media/images/6b12/eeda/205a/8d01/89a6/e4cc/medium_jpg/dos-vistas-studio-saxe_20.jpg?1796402947",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189809/shuang-jing-zhi-wu-studio-saxe",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "盒子中的多变住宅综合体 / fala",
+      "imageUrl": "https://images.adsttc.com/media/images/6b0d/e32c/98bf/8f5e/018e/a68b/medium_jpg/conjunto-residencial-variations-in-a-box-fala_2.jpg?1796072252",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189592/he-zi-zhong-de-duo-bian-zhu-zhai-zong-he-ti-fala",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "托利观景大厦 / Flad Architects",
+      "imageUrl": "https://images.adsttc.com/media/images/66a7/970b/c91a/f900/016e/2e4d/medium_jpg/8_Torrey_View_Photos_by_Jason_ORear_indesign.jpg?1722259294",
+      "sourceUrl": "https://www.archdaily.cn/zh/1019775/tuo-li-guan-jing-da-sha-flad-architects",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "Memel City / arches",
+      "imageUrl": "https://images.adsttc.com/media/images/6b11/913a/1c13/4b00/01b8/7743/medium_jpg/4.jpg?1796313477",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189766/memel-city-arches",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}

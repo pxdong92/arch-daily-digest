@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-05",
+  "lastUpdated": "2026-12-05T22:30:25.019Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "三条之屋 / 岛田阳建筑事务所",
+      "imageUrl": "https://images.adsttc.com/media/images/6b09/a609/3a16/4b00/0109/323d/medium_jpg/18_House_in_Sanjo.jpg?1795794493",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189748/san-tiao-zhi-wu-dao-tian-yang-jian-zhu-shi-wu-suo",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "A 住宅 / Uso estudio",
+      "imageUrl": "https://images.adsttc.com/media/images/6b11/c00e/1c13/4b00/01b8/78b3/medium_jpg/Panorama_4.jpg?1796325507",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189743/a-zhu-zhai-uso-estudio",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "Odiseo 美食与休闲中心 / Clavel Arquitectos",
+      "imageUrl": "https://images.adsttc.com/media/images/608c/9348/f91c/816f/5300/0086/medium_jpg/02_Photo_by_David_Frutos_(BIS_images).jpg?1619825463",
+      "sourceUrl": "https://www.archdaily.cn/zh/1179396/odiseo-mei-shi-yu-xiu-xian-zhong-xin-clavel-arquitectos",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "工作室 4 / Gil Mello Arquitetura",
+      "imageUrl": "https://images.adsttc.com/media/images/6b0f/0735/c1e6/c900/01d6/367c/medium_jpg/selecionadas__23_.jpg?1796147312",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189587/gong-zuo-shi-4-gil-mello-arquitetura",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "CL 住宅 / Jaime Arena",
+      "imageUrl": "https://images.adsttc.com/media/images/6af3/3b32/eabd/2a00/0192/bffb/medium_jpg/L27_003.jpg?1794325323",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189805/cl-zhu-zhai-jaime-arena",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}

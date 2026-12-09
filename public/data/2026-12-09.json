@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-09",
+  "lastUpdated": "2026-12-09T01:29:43.031Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "Casa Ricardos / ALE Estudio",
+      "imageUrl": "https://images.adsttc.com/media/images/6af7/01b1/eabd/2a00/0192/e3bc/medium_jpg/ALE_GeneralRicardos_005_EDIT_2.jpg?1794572744",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189840/casa-ricardos-ale-estudio",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "Jesuíno 住宅 / Canoa Arquitetura",
+      "imageUrl": "https://images.adsttc.com/media/images/6b11/d1eb/1c13/4b00/01b8/791e/medium_jpg/0492.Canoa.CasaJesuino-PKOK0272.jpg?1796330021",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189791/jesuino-zhu-zhai-canoa-arquitetura",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "沿海温室 / Carlos Pastor Santa María Arquitectos Colaboradores",
+      "imageUrl": "https://images.adsttc.com/media/images/6b13/0e86/205a/8d5c/07da/5782/medium_jpg/invernadero-costero-carlos-pastor-santa-maria-arquitectos-colaboradores_10.jpg?1796411067",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189838/yan-hai-wen-shi-carlos-pastor-santa-maria-arquitectos-colaboradores",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "Circolo Italiano – 商业室内设计 / MNMA studio",
+      "imageUrl": "https://images.adsttc.com/media/images/6b16/a40b/1c13/4b00/01b8/829e/medium_jpg/mnma.studio_2751.jpg?1796645967",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189893/circolo-italiano-shang-ye-shi-nei-she-ji-mnma-studio",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "镜屋 / MU Architecture",
+      "imageUrl": "https://images.adsttc.com/media/images/6b13/2a1a/1c13/4b00/01b8/7edf/medium_jpg/0010_L-H_07389_Raphael-Thibodeau_copie.jpg?1796418115",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189908/jing-wu-mu-architecture",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}

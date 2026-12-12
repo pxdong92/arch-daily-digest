@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "lastUpdated": "2026-12-12T07:54:45.611Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "阿尔斯公寓 / Fallone Studio",
+      "imageUrl": "https://images.adsttc.com/media/images/6b15/666f/1c13/4b00/01b8/7f9f/medium_jpg/ALB_5758.jpg?1796564632",
+      "sourceUrl": "https://www.archdaily.cn/zh/1189880/a-er-si-gong-yu-fallone-studio",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "Casa Praia Brava / Studio Arthur Casas",
+      "imageUrl": "https://images.adsttc.com/media/images/6b1a/f09c/1c13/4b00/01b8/9d7b/medium_jpg/Praia_Brava_House__24_.jpg?1796928543",
+      "sourceUrl": "https://www.archdaily.cn/zh/1190118/casa-praia-brava-studio-arthur-casas",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "Calfuco 避难所 / Tomás de Iruarrizaga",
+      "imageUrl": "https://images.adsttc.com/media/images/6876/e4ed/6df6/fa14/b590/71df/medium_jpg/refugio-calfuco-tomas-de-iruarrizaga_9.jpg?1752622341",
+      "sourceUrl": "https://www.archdaily.cn/zh/1153009/calfuco-bi-nan-suo-tomas-de-iruarrizaga",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "拱门公寓 / PS | Pascali Semerdjian Arquitetos",
+      "imageUrl": "https://images.adsttc.com/media/images/6b1a/e55f/1c13/4b00/01b8/9b12/medium_jpg/_DSF4067_-_Copia.jpg?1796924896",
+      "sourceUrl": "https://www.archdaily.cn/zh/1190186/gong-men-gong-yu-ps-pascali-semerdjian-arquitetos",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "灯笼房 / Leckie Studio Architecture + Design",
+      "imageUrl": "https://images.adsttc.com/media/images/6b1a/f537/1c13/4b00/01b8/9dbe/medium_jpg/02_-_Lantern_House_South_Elevation_copy.jpg?1796929104",
+      "sourceUrl": "https://www.archdaily.cn/zh/1190123/deng-long-fang-leckie-studio-architecture-plus-design",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}

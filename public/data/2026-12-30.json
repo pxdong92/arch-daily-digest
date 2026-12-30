@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-30",
+  "lastUpdated": "2026-12-30T23:56:36.715Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "Prisma 住宅 / PS | Pascali Semerdjian Arquitetos",
+      "imageUrl": "https://images.adsttc.com/media/images/6b32/9b62/3184/a500/0113/b5d3/medium_jpg/_DSF3202.jpg?1798478809",
+      "sourceUrl": "https://www.archdaily.cn/zh/1191027/prisma-zhu-zhai-ps-pascali-semerdjian-arquitetos",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "三玛丽亚 / Claudio Rojas",
+      "imageUrl": "https://images.adsttc.com/media/images/6b34/32da/3184/a500/0113/ef2e/medium_jpg/05_Las_Tres_Marias_Marcos_Zegers.jpg?1798583038",
+      "sourceUrl": "https://www.archdaily.cn/zh/1191121/san-ma-li-ya-claudio-rojas",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "磨坊之家 / Silverline",
+      "imageUrl": "https://images.adsttc.com/media/images/693b/47cb/e123/2a00/01c3/872d/medium_jpg/20250901-SILVERLINE-CASA-DO-ENGENHO-003.jpg?1765492782",
+      "sourceUrl": "https://www.archdaily.cn/zh/1065985/mo-fang-zhi-jia-silverline",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "SARVASVA 大楼 / SPASM Design Architects",
+      "imageUrl": "https://images.adsttc.com/media/images/66cc/cb96/f999/c601/7cdd/a4c1/medium_jpg/sarvasva-building-spasm-design-architects_1.jpg?1724697519",
+      "sourceUrl": "https://www.archdaily.cn/zh/1166787/sarvasva-da-lou-spasm-design-architects",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "沙丘隐居之所 / Anders Berensson Architects",
+      "imageUrl": "https://images.adsttc.com/media/images/6b21/1daa/6815/5500/01df/f399/medium_jpg/ABA_Sand_Tucked_House_2_Exterior_From_the_main_building_350_dpi.jpg?1797332494",
+      "sourceUrl": "https://www.archdaily.cn/zh/1191072/sha-qiu-yin-ju-zhi-suo-anders-berensson-architects",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}

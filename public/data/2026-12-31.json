@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "lastUpdated": "2026-12-31T21:37:54.445Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "Cardenal 大楼 / Sol Galliano",
+      "imageUrl": "https://images.adsttc.com/media/images/6b35/a2d5/70ad/ec54/dd7f/0ce3/medium_jpg/edificio-cardenal-sol-galliano_24.jpg?1798677221",
+      "sourceUrl": "https://www.archdaily.cn/zh/1191131/cardenal-da-lou-sol-galliano",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "Eira do Cruzeiro 住宅 / NOVA",
+      "imageUrl": "https://images.adsttc.com/media/images/6938/0e5e/e123/2a00/01c3/83ca/medium_jpg/ffebaa24-7e9f-4deb-b896-196d7a94d9f7_rw_3840.jpg?1765281434",
+      "sourceUrl": "https://www.archdaily.cn/zh/1067934/eira-do-cruzeiro-zhu-zhai-nova",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "猎鹰岩住宅 / Alterstudio Architecture",
+      "imageUrl": "https://images.adsttc.com/media/images/6931/8853/243c/4d5a/4987/67e1/medium_jpg/falcon-ledge-residence-alterstudio-architecture_18.jpg?1764853876",
+      "sourceUrl": "https://www.archdaily.cn/zh/1067247/xi-ying-yan-zhu-zhai-alterstudio-architecture",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "巴黎 DRIEAT 总部改造 / AIA Life Designers + Atelier Philéas",
+      "imageUrl": "https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/medium_jpg/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049",
+      "sourceUrl": "https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "激进的集体主义：古巴“微型建设队”住房计划的遗产",
+      "imageUrl": "https://images.adsttc.com/media/images/6a88/bc03/ac8b/af01/892c/e4a6/medium_jpg/concrete-and-repetition-the-legacy-of-cubas-microbrigadas-in-havana_3.jpg?1787345964",
+      "sourceUrl": "https://www.archdaily.cn/zh/1183891/ji-jin-de-ji-ti-zhu-yi-gu-ba-wei-xing-jian-she-dui-zhu-fang-ji-hua-de-yi-chan",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}

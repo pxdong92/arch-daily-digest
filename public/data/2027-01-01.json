@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-01",
+  "lastUpdated": "2027-01-01T21:52:00.266Z",
+  "gooood": [],
+  "archdaily": [
+    {
+      "id": "archdaily-0",
+      "title": "Sōko 餐厅 / CAAM 建筑事务所",
+      "imageUrl": "https://images.adsttc.com/media/images/67f6/896d/080a/9a01/8669/499f/medium_jpg/soko-caam-arquitectos_1.jpg?1744210328",
+      "sourceUrl": "https://www.archdaily.cn/zh/1151369/soko-can-ting-caam-jian-zhu-shi-wu-suo",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-1",
+      "title": "贝尔迪泽拉住宅 / Estúdio AMATAM",
+      "imageUrl": "https://images.adsttc.com/media/images/6912/7623/3dc8/e601/7e27/b2a6/medium_jpg/casa-da-verdizela-estudio-amatam_10.jpg?1762817596",
+      "sourceUrl": "https://www.archdaily.cn/zh/1151596/bei-er-di-ze-la-zhu-zhai-estudio-amatam",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-2",
+      "title": "混凝土外壳，NAU 住宅 / MUKA Arquitectura",
+      "imageUrl": "https://images.adsttc.com/media/images/63e6/406a/805c/6125/5309/4197/medium_jpg/casa-nau-muka-arquitectura_2.jpg?1676034194",
+      "sourceUrl": "https://www.archdaily.cn/zh/1000746/hun-ning-tu-wai-ke-nau-zhu-zhai-muka-arquitectura",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-3",
+      "title": "湖畔画廊住宅 / Atelier Échelle",
+      "imageUrl": "https://images.adsttc.com/media/images/67d3/28ce/5165/5001/7bc8/8ec5/medium_jpg/lakeside-gallery-residence-atelier-echelle_1.jpg?1741891813",
+      "sourceUrl": "https://www.archdaily.cn/zh/1068109/hu-pan-hua-lang-zhu-zhai-atelier-echelle",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    },
+    {
+      "id": "archdaily-4",
+      "title": "界线之外：从俱乐部会所到体育场的11个网球建筑项目",
+      "imageUrl": "https://images.adsttc.com/media/images/6b16/7d01/1c72/c92e/24a0/f1a9/medium_jpg/the-architecture-of-tennis-11-projects-beyond-the-lines_1.jpg?1796635913",
+      "sourceUrl": "https://www.archdaily.cn/zh/1190519/jie-xian-zhi-wai-cong-ju-le-bu-hui-suo-dao-ti-yu-chang-de-11ge-wang-qiu-jian-zhu-xiang-mu",
+      "source": "archdaily",
+      "architect": null,
+      "category": null
+    }
+  ]
+}
